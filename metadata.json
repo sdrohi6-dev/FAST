@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Billing and Menu Management",
+  "description": "An elegant billing, menu catalog CRUD, and sales reporting application for restaurants, featuring cart checkout, QR payments, receipt printing, and daily/monthly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
